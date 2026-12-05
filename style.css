@@ -142,7 +142,7 @@ html, body {
   border-radius: 16px; overflow:hidden;
   background: 
   linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),
-  url('images/map/1.jpg') center/cover no-repeat;
+  url('images/Map/1.png') center/cover no-repeat;
 }
 #map-nav { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:14px 0 4px; }
 .loc {
